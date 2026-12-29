@@ -1,0 +1,106 @@
+{
+  "benchmark_date_utc" : "2026-12-29T18:00:55Z",
+  "configuration" : {
+    "base_interval_px" : 1.5,
+    "cascade_atlas_resolution" : [
+      512,
+      512
+    ],
+    "num_cascades" : 5,
+    "output_resolution" : [
+      256,
+      256
+    ],
+    "ping_pong_vram_mb" : 8,
+    "probe_spacing_px_by_cascade" : [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "rays_per_probe_by_cascade" : [
+      4,
+      16,
+      64,
+      256,
+      1024
+    ],
+    "timed_runs_per_rc_mode" : 20
+  },
+  "hardware" : {
+    "gpu_name" : "Intel(R) Iris(TM) Graphics 6000",
+    "has_unified_memory" : true,
+    "is_low_power" : true,
+    "max_threads_per_threadgroup" : 1024
+  },
+  "monte_carlo_reference" : {
+    "mc_1024_spp" : {
+      "gpu_ms" : 207.7063,
+      "psnr_db_vs_mc4096" : 68.867099999999994,
+      "rmse_vs_mc4096" : 0.001369,
+      "wall_ms" : 209.4941
+    },
+    "mc_4096_spp" : {
+      "gpu_ms" : 854.44200000000001,
+      "wall_ms" : 859.86710000000005
+    }
+  },
+  "radiance_cascades_results" : {
+    "bilinear_fix_delta" : {
+      "full_scene_rmse_reduction_pct" : 36.568899999999999,
+      "gpu_time_overhead_ratio" : 5.5743999999999998,
+      "psnr_gain_db" : 3.9540000000000002,
+      "thin_wall_max_leak_reduction_pct" : -4.194,
+      "thin_wall_umbra_rmse_reduction_pct" : 37.473999999999997
+    },
+    "bilinear_fix_rc" : {
+      "full_scene_mae_vs_mc4096" : 0.0050980000000000001,
+      "full_scene_psnr_db_vs_mc4096" : 48.1706,
+      "full_scene_rmse_vs_mc4096" : 0.014834,
+      "lit_zone_mean_luma" : 0.73110900000000001,
+      "median_gpu_ms" : 27.534199999999998,
+      "median_wall_ms" : 28.388000000000002,
+      "nan_or_inf_count" : 0,
+      "negative_channel_count" : 0,
+      "shadow_attenuation_ratio" : 0.034606999999999999,
+      "speedup_vs_mc_1024_gpu" : 7.5435999999999996,
+      "speedup_vs_mc_4096_gpu" : 31.032,
+      "thin_wall_ref_mean_luma" : 0.025184999999999999,
+      "thin_wall_umbra_max_leak" : 0.024698000000000001,
+      "thin_wall_umbra_mean_luma" : 0.025301000000000001,
+      "thin_wall_umbra_rmse" : 0.003437
+    },
+    "standard_rc" : {
+      "full_scene_mae_vs_mc4096" : 0.010052999999999999,
+      "full_scene_psnr_db_vs_mc4096" : 44.2166,
+      "full_scene_rmse_vs_mc4096" : 0.023386000000000001,
+      "lit_zone_mean_luma" : 0.73558500000000004,
+      "median_gpu_ms" : 4.9394,
+      "median_wall_ms" : 5.8299000000000003,
+      "nan_or_inf_count" : 0,
+      "negative_channel_count" : 0,
+      "shadow_attenuation_ratio" : 0.036031000000000001,
+      "speedup_vs_mc_1024_gpu" : 42.050899999999999,
+      "speedup_vs_mc_4096_gpu" : 172.98500000000001,
+      "thin_wall_ref_mean_luma" : 0.025184999999999999,
+      "thin_wall_umbra_max_leak" : 0.023703999999999999,
+      "thin_wall_umbra_mean_luma" : 0.026504,
+      "thin_wall_umbra_rmse" : 0.0054970000000000001
+    }
+  },
+  "white_furnace_energy_conservation" : {
+    "bilinear_fix_rc" : {
+      "expected_radiance" : 1,
+      "max_abs_deviation" : 0,
+      "measured_mean_radiance" : 1,
+      "nan_or_inf_count" : 0
+    },
+    "standard_rc" : {
+      "expected_radiance" : 1,
+      "max_abs_deviation" : 0,
+      "measured_mean_radiance" : 1,
+      "nan_or_inf_count" : 0
+    }
+  }
+}
